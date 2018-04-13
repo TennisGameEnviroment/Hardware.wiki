@@ -36,7 +36,7 @@ Vz (botón)	Min: 0 V	Med: 0	Max 2.54
 
 Para Vz se colocó una resistencia de PULL- UP de 15K. 
 Por el comportamiento y rangos del Joystick y su calibración bastante lineal no se utilizaron los canales de acondicionamiento para este sensor.
-a)	Instrumentación del Acelerómetro:
+b)	Instrumentación del Acelerómetro:
 Entradas:
 VCC = 3V
 GND
@@ -48,11 +48,11 @@ Vy	Min:0.13 V	Med:1.14V	Max:2.21
 Ambos ejes del acelerómetro se conectaron al circuito de acondicionamiento.
 Conexiones al DEMOQE (por PIN):
 
-Joystick X	PTA0
-Joystick Y	PTA1
-Acelerómetro X	PTA6
-Acelerómetro Y	PTA7
-Joystick Z	PTA3
+Joystick X	      PTA0
+Joystick Y	      PTA1
+Acelerómetro X	      PTA6
+Acelerómetro Y	      PTA7
+Joystick Z	      PTA3
 
 Dentro de microprocesador se definió PTA2 como bit de entrada para usarlo como ENTER en el teclado.
 Los canales analógicos pasaron por un ADC multiplexado de 12 bits. 
